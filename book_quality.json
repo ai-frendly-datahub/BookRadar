@@ -1,6 +1,6 @@
 {
   "category": "book",
-  "generated_at": "2026-12-04T01:48:50.127210+00:00",
+  "generated_at": "2026-12-05T08:51:50.497100+00:00",
   "scope_note": "BookRadar separates retailer ranking, library lending, author event, and award evidence from broad publishing news, review, and community feeds. Community discussion remains contextual until ISBN or event identifiers exist.",
   "summary": {
     "total_sources": 32,
@@ -16,20 +16,20 @@
     "collection_error_count": 0,
     "sales_ranking_events": 45,
     "library_lending_events": 0,
-    "author_event_events": 23,
-    "award_signal_events": 101,
-    "book_signal_event_count": 169,
-    "official_or_operational_event_count": 125,
+    "author_event_events": 21,
+    "award_signal_events": 88,
+    "book_signal_event_count": 154,
+    "official_or_operational_event_count": 115,
     "community_proxy_event_count": 0,
-    "complete_canonical_key_count": 136,
-    "proxy_canonical_key_count": 33,
+    "complete_canonical_key_count": 123,
+    "proxy_canonical_key_count": 31,
     "missing_canonical_key_count": 0,
-    "isbn_present_count": 136,
-    "author_present_count": 83,
-    "publisher_present_count": 45,
-    "rank_present_count": 62,
+    "isbn_present_count": 123,
+    "author_present_count": 76,
+    "publisher_present_count": 44,
+    "rank_present_count": 59,
     "lending_count_present_count": 0,
-    "event_required_field_gap_count": 47,
+    "event_required_field_gap_count": 42,
     "tracked_source_gap_count": 0,
     "missing_event_model_count": 1,
     "source_backlog_candidate_count": 4,
@@ -49,7 +49,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 281,
+      "article_count": 252,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -75,7 +75,7 @@
       "article_count": 45,
       "event_count": 45,
       "latest_event_at": "2026-11-29T22:03:23+00:00",
-      "age_days": 4.16,
+      "age_days": 5.45,
       "latest_title": "11위 사카모토 데이즈 28 (더블 특전판)",
       "latest_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408025667&radar_rank=11&radar_ranking_date=20261129220323&rssType=5&type=item",
       "latest_source_signal": [
@@ -240,7 +240,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 130,
+      "article_count": 139,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -263,7 +263,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 69,
+      "article_count": 70,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -286,7 +286,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 25,
+      "article_count": 24,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -332,7 +332,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 83,
+      "article_count": 80,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -378,7 +378,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 70,
+      "article_count": 63,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -782,6 +782,50 @@
   ],
   "events": [
     {
+      "source": "The Guardian Books",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "The best crime and thrillers of 2026",
+      "url": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026",
+      "source_url": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026",
+      "event_at": "2026-12-04T16:00:01+00:00",
+      "isbn": "9780241743980",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "award",
+      "genre": [
+        "mystery"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [
+        "award"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_edition:9780241743980",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:0c534b84816c:20261204",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
       "source": "Literary Hub",
       "source_type": "rss",
       "trust_tier": "T3_professional",
@@ -918,6 +962,438 @@
       "required_field_gaps": [
         "isbn"
       ]
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "author_event",
+      "title": "얼어붙은 강/에어리얼 로혼 지음, 서장혁 옮김/토마토출판사",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408709840&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408709840&rssType=1&type=item",
+      "event_at": "2026-12-03T07:25:00+00:00",
+      "isbn": "408709840",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "북클럽",
+      "award_name": "문학상",
+      "genre": [
+        "소설",
+        "시",
+        "희곡",
+        "문학",
+        "역사"
+      ],
+      "publisher": [
+        "출판사"
+      ],
+      "book_type": [
+        "베스트셀러"
+      ],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "문학상",
+        "올해의 책",
+        "선정",
+        "후보"
+      ],
+      "book_event": [
+        "북클럽"
+      ],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408709840",
+      "canonical_key_status": "complete",
+      "event_key": "author_event:94ee5803de08:20261203",
+      "required_field_proxy": {
+        "author_name": true,
+        "venue": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "얼어붙은 강/에어리얼 로혼 지음, 서장혁 옮김/토마토출판사",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408709840&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408709840&rssType=1&type=item",
+      "event_at": "2026-12-03T07:25:00+00:00",
+      "isbn": "408709840",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "북클럽",
+      "award_name": "문학상",
+      "genre": [
+        "소설",
+        "시",
+        "희곡",
+        "문학",
+        "역사"
+      ],
+      "publisher": [
+        "출판사"
+      ],
+      "book_type": [
+        "베스트셀러"
+      ],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "문학상",
+        "올해의 책",
+        "선정",
+        "후보"
+      ],
+      "book_event": [
+        "북클럽"
+      ],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408709840",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:94ee5803de08:20261203",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "소리를 그리는 아이/최영란 지음, 홍선주 그림/책과함께어린이",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408687978&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408687978&rssType=1&type=item",
+      "event_at": "2026-12-03T05:22:00+00:00",
+      "isbn": "408687978",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "선정",
+      "genre": [
+        "시",
+        "역사",
+        "어린이",
+        "동화"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "선정"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408687978",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:c706f68fe440:20261203",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "author_event",
+      "title": "나, 크리스마스트리/사노 요코 지음, 김영순 옮김/문학과지성사",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408682359&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408682359&rssType=1&type=item",
+      "event_at": "2026-12-03T04:28:00+00:00",
+      "isbn": "408682359",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "도서전",
+      "award_name": "",
+      "genre": [
+        "시",
+        "문학",
+        "그림책"
+      ],
+      "publisher": [
+        "문학과지성사"
+      ],
+      "book_type": [],
+      "author": [
+        "작가"
+      ],
+      "award": [],
+      "book_event": [
+        "도서전"
+      ],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408682359",
+      "canonical_key_status": "complete",
+      "event_key": "author_event:815e946946f0:20261203",
+      "required_field_proxy": {
+        "author_name": true,
+        "venue": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "전 항설백물어/쿄고쿠 나츠히코 지음, 심정명 옮김/비채",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408667084&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408667084&rssType=1&type=item",
+      "event_at": "2026-12-03T01:27:00+00:00",
+      "isbn": "408667084",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "문학상",
+      "genre": [
+        "소설",
+        "시",
+        "희곡",
+        "문학",
+        "추리"
+      ],
+      "publisher": [],
+      "book_type": [
+        "시리즈"
+      ],
+      "author": [],
+      "award": [
+        "문학상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408667084",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:bfb58ab22ce8:20261203",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "0은 어떻게 세?/함기석 지음, 주미루 그림/창비",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408666798&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408666798&rssType=1&type=item",
+      "event_at": "2026-12-03T01:23:00+00:00",
+      "isbn": "408666798",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "시",
+        "문학",
+        "어린이",
+        "동화"
+      ],
+      "publisher": [
+        "창비",
+        "문학동네",
+        "비룡소"
+      ],
+      "book_type": [],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "수상",
+        "문학상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408666798",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:b86049405c2f:20261203",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "멍멍이 순찰대 동구랑 땡 2/홍민정 지음, 신민재 그림/주니어김영사",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408665534&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408665534&rssType=1&type=item",
+      "event_at": "2026-12-03T01:08:00+00:00",
+      "isbn": "408665534",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "시",
+        "추리",
+        "어린이",
+        "동화"
+      ],
+      "publisher": [
+        "김영사"
+      ],
+      "book_type": [
+        "세트",
+        "시리즈"
+      ],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "수상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408665534",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:f0e7feb63444:20261203",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "나는야 꼬마 어린이/송언 지음, 윤담요 그림/웅진주니어",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408663693&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408663693&rssType=1&type=item",
+      "event_at": "2026-12-03T00:42:00+00:00",
+      "isbn": "408663693",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "선정",
+      "genre": [
+        "시",
+        "예술",
+        "어린이",
+        "동화"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "선정"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:408663693",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:dd6dd9fc25a3:20261203",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
     },
     {
       "source": "Book Riot",
@@ -6107,26 +6583,81 @@
       ]
     },
     {
-      "source": "Literary Hub",
+      "source": "The Guardian Books",
       "source_type": "rss",
-      "trust_tier": "T3_professional",
+      "trust_tier": "T2_institutional",
       "content_type": "review",
       "collection_tier": "C1_rss",
       "producer_role": "",
       "info_purpose": [],
       "event_model": "award_signal",
-      "title": "Lit Hub Daily: November 20, 2026",
-      "url": "https://lithub.com/lit-hub-daily-november-20-2026",
-      "source_url": "https://lithub.com/lit-hub-daily-november-20-2026",
-      "event_at": "2026-11-20T11:30:45+00:00",
+      "title": "‘We are dream-walking into a desperate situation’: the Booker prize winner on his sci-fi alien invasion wakeup call",
+      "url": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
+      "source_url": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
+      "event_at": "2026-11-11T05:00:30+00:00",
       "isbn": "",
       "rank": null,
       "retailer": "",
       "library_network": "",
       "lending_count": null,
       "venue": "",
+      "award_name": "booker",
+      "genre": [
+        "fiction",
+        "novel",
+        "sf"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "author"
+      ],
+      "award": [
+        "booker",
+        "winner"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_edition:title:785d192e6e4b",
+      "canonical_key_status": "title_proxy",
+      "event_key": "award_signal:8a97612b88ad:20261111",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
+      "source": "NPR Books",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "'Huna' writer wins National Book Award for non-fiction, after not being allowed into the U.S.",
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6037553/huna-writer-wins-national-book-award-for-non-fiction-after-not-being-allowed-into-the-u-s",
+      "source_url": "https://www.npr.org/2026/11/19/nx-s1-6037553/huna-writer-wins-national-book-award-for-non-fiction-after-not-being-allowed-into-the-u-s",
+      "event_at": "2026-11-19T06:13:22+00:00",
+      "isbn": "6037553",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
       "award_name": "award",
-      "genre": [],
+      "genre": [
+        "fiction",
+        "essay",
+        "memoir"
+      ],
       "publisher": [],
       "book_type": [],
       "author": [
@@ -6140,9 +6671,104 @@
         "book_review_source",
         "editorial_coverage"
       ],
-      "canonical_key": "book_edition:title:a06cb776f518",
+      "canonical_key": "book_edition:6037553",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:4097546f3bd2:20261119",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Publishers Weekly",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Don DeLillo’s Slapshot",
+      "url": "http://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101830-don-delillo-s-slapshot.html",
+      "source_url": "http://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101830-don-delillo-s-slapshot.html",
+      "event_at": "2026-11-20T05:00:00+00:00",
+      "isbn": "101830",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "award",
+      "genre": [
+        "novel",
+        "romance"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [
+        "award",
+        "winner"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:101830",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:9611c195fa5e:20261120",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "The Guardian Books",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "The Man With Many Names by Georgi Gospodinov review – playful and profound tales from Bulgaria",
+      "url": "https://www.theguardian.com/books/2026/nov/11/the-man-with-many-names-by-georgi-gospodinov-review-playful-and-profound-tales-from-bulgaria",
+      "source_url": "https://www.theguardian.com/books/2026/nov/11/the-man-with-many-names-by-georgi-gospodinov-review-playful-and-profound-tales-from-bulgaria",
+      "event_at": "2026-11-11T09:00:34+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "booker",
+      "genre": [
+        "fiction",
+        "fantasy"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "author",
+        "translator"
+      ],
+      "award": [
+        "booker",
+        "winner"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_edition:title:61d79c7c5372",
       "canonical_key_status": "title_proxy",
-      "event_key": "award_signal:c1220f68ef44:20261120",
+      "event_key": "award_signal:50cea91d71a5:20261111",
       "required_field_proxy": {
         "isbn": false,
         "award_name": true,
@@ -6153,18 +6779,18 @@
       ]
     },
     {
-      "source": "Literary Hub",
+      "source": "New York Times Books",
       "source_type": "rss",
-      "trust_tier": "T3_professional",
+      "trust_tier": "T2_institutional",
       "content_type": "review",
       "collection_tier": "C1_rss",
       "producer_role": "",
       "info_purpose": [],
       "event_model": "award_signal",
-      "title": "How Ten National Book Award Finalists Tackle Writer’s Block",
-      "url": "https://lithub.com/how-ten-national-book-award-finalists-tackle-writers-block",
-      "source_url": "https://lithub.com/how-ten-national-book-award-finalists-tackle-writers-block",
-      "event_at": "2026-11-20T09:02:23+00:00",
+      "title": "National Book Award for Nonfiction Goes to Writer Denied Visa to Attend",
+      "url": "https://www.nytimes.com/2026/11/18/books/national-book-award-for-nonfiction-goes-to-writer-denied-visa-to-attend.html",
+      "source_url": "https://www.nytimes.com/2026/11/18/books/national-book-award-for-nonfiction-goes-to-writer-denied-visa-to-attend.html",
+      "event_at": "2026-11-19T20:47:40+00:00",
       "isbn": "",
       "rank": null,
       "retailer": "",
@@ -6172,7 +6798,10 @@
       "lending_count": null,
       "venue": "",
       "award_name": "award",
-      "genre": [],
+      "genre": [
+        "fiction",
+        "memoir"
+      ],
       "publisher": [],
       "book_type": [],
       "author": [
@@ -6187,9 +6816,9 @@
         "book_review_source",
         "editorial_coverage"
       ],
-      "canonical_key": "book_edition:title:88d3cfee4290",
+      "canonical_key": "book_edition:title:d349dc12bce8",
       "canonical_key_status": "title_proxy",
-      "event_key": "award_signal:d9e5bb484562:20261120",
+      "event_key": "award_signal:a52dd9696eab:20261119",
       "required_field_proxy": {
         "isbn": false,
         "award_name": true,
@@ -6371,52 +7000,6 @@
       "required_field_gaps": []
     },
     {
-      "source": "Publishers Weekly",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "Don DeLillo’s Slapshot",
-      "url": "http://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101830-don-delillo-s-slapshot.html",
-      "source_url": "http://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101830-don-delillo-s-slapshot.html",
-      "event_at": "2026-11-20T05:00:00+00:00",
-      "isbn": "101830",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [
-        "novel",
-        "romance"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "award",
-        "winner"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:101830",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:9611c195fa5e:20261120",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
       "source": "알라딘 신간",
       "source_type": "rss",
       "trust_tier": "T1_official",
@@ -6524,206 +7107,6 @@
         "source_url": true
       },
       "required_field_gaps": []
-    },
-    {
-      "source": "The Guardian Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "‘We are dream-walking into a desperate situation’: the Booker prize winner on his sci-fi alien invasion wakeup call",
-      "url": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
-      "source_url": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
-      "event_at": "2026-11-11T05:00:30+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "booker",
-      "genre": [
-        "fiction",
-        "novel",
-        "sf"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "author"
-      ],
-      "award": [
-        "booker",
-        "winner"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_edition:title:785d192e6e4b",
-      "canonical_key_status": "title_proxy",
-      "event_key": "award_signal:8a97612b88ad:20261111",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "NPR Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "'Huna' writer wins National Book Award for non-fiction, after not being allowed into the U.S.",
-      "url": "https://www.npr.org/2026/11/19/nx-s1-6037553/huna-writer-wins-national-book-award-for-non-fiction-after-not-being-allowed-into-the-u-s",
-      "source_url": "https://www.npr.org/2026/11/19/nx-s1-6037553/huna-writer-wins-national-book-award-for-non-fiction-after-not-being-allowed-into-the-u-s",
-      "event_at": "2026-11-19T06:13:22+00:00",
-      "isbn": "6037553",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [
-        "fiction",
-        "essay",
-        "memoir"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "writer"
-      ],
-      "award": [
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_edition:6037553",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:4097546f3bd2:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "The Guardian Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "The Man With Many Names by Georgi Gospodinov review – playful and profound tales from Bulgaria",
-      "url": "https://www.theguardian.com/books/2026/nov/11/the-man-with-many-names-by-georgi-gospodinov-review-playful-and-profound-tales-from-bulgaria",
-      "source_url": "https://www.theguardian.com/books/2026/nov/11/the-man-with-many-names-by-georgi-gospodinov-review-playful-and-profound-tales-from-bulgaria",
-      "event_at": "2026-11-11T09:00:34+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "booker",
-      "genre": [
-        "fiction",
-        "fantasy"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "author",
-        "translator"
-      ],
-      "award": [
-        "booker",
-        "winner"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_edition:title:61d79c7c5372",
-      "canonical_key_status": "title_proxy",
-      "event_key": "award_signal:50cea91d71a5:20261111",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "New York Times Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "National Book Award for Nonfiction Goes to Writer Denied Visa to Attend",
-      "url": "https://www.nytimes.com/2026/11/18/books/national-book-award-for-nonfiction-goes-to-writer-denied-visa-to-attend.html",
-      "source_url": "https://www.nytimes.com/2026/11/18/books/national-book-award-for-nonfiction-goes-to-writer-denied-visa-to-attend.html",
-      "event_at": "2026-11-19T20:47:40+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [
-        "fiction",
-        "memoir"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "author",
-        "writer"
-      ],
-      "award": [
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_edition:title:d349dc12bce8",
-      "canonical_key_status": "title_proxy",
-      "event_key": "award_signal:a52dd9696eab:20261119",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
     },
     {
       "source": "알라딘 신간",
@@ -6932,6 +7315,99 @@
         "source_url": true
       },
       "required_field_gaps": []
+    },
+    {
+      "source": "Literary Hub",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Lit Hub Daily: November 20, 2026",
+      "url": "https://lithub.com/lit-hub-daily-november-20-2026",
+      "source_url": "https://lithub.com/lit-hub-daily-november-20-2026",
+      "event_at": "2026-11-20T11:30:45+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "award",
+      "genre": [],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "writer"
+      ],
+      "award": [
+        "award"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_edition:title:a06cb776f518",
+      "canonical_key_status": "title_proxy",
+      "event_key": "award_signal:c1220f68ef44:20261120",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
+      "source": "Literary Hub",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "How Ten National Book Award Finalists Tackle Writer’s Block",
+      "url": "https://lithub.com/how-ten-national-book-award-finalists-tackle-writers-block",
+      "source_url": "https://lithub.com/how-ten-national-book-award-finalists-tackle-writers-block",
+      "event_at": "2026-11-20T09:02:23+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "award",
+      "genre": [],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "author",
+        "writer"
+      ],
+      "award": [
+        "award"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_edition:title:88d3cfee4290",
+      "canonical_key_status": "title_proxy",
+      "event_key": "award_signal:d9e5bb484562:20261120",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
     },
     {
       "source": "Publishers Weekly",
@@ -7925,1226 +8401,6 @@
         "isbn": true,
         "rank": true,
         "retailer": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Literary Hub",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "Abdelrahman ElGendy has won the National Book Award, despite the Times’ claims that he is ineligible.",
-      "url": "https://lithub.com/abdelrahman-elgendy-has-won-the-national-book-award-despite-the-times-claims-that-he-is-ineligible",
-      "source_url": "https://lithub.com/abdelrahman-elgendy-has-won-the-national-book-award-despite-the-times-claims-that-he-is-ineligible",
-      "event_at": "2026-11-19T19:16:19+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [
-        "literature",
-        "memoir"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "writer"
-      ],
-      "award": [
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_edition:title:401b5284e03b",
-      "canonical_key_status": "title_proxy",
-      "event_key": "award_signal:574bdf04b909:20261119",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "내가 별로 생각하고 싶지 않은 것/옌터 포스트휘마 지음, 신혜빈 옮김/문학동네",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407476428&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407476428&rssType=1&type=item",
-      "event_at": "2026-11-19T05:49:00+00:00",
-      "isbn": "407476428",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "부커상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학"
-      ],
-      "publisher": [
-        "문학동네"
-      ],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "부커상",
-        "문학상",
-        "후보"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407476428",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:cccb366278ab:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "재난관리청 특별기밀자료들/유아사 지음/황금가지",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407458180&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407458180&rssType=1&type=item",
-      "event_at": "2026-11-19T03:11:00+00:00",
-      "isbn": "407458180",
-      "rank": 1,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "동화"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "수상",
-        "문학상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407458180",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:274a28e50b66:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "에덴브릿지호텔 신입 직원들을 위한 행동 지침서/지야.코코아드림.녹차빙수 지음/황금가지",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407457951&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407457951&rssType=1&type=item",
-      "event_at": "2026-11-19T03:08:00+00:00",
-      "isbn": "407457951",
-      "rank": 1,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "",
-      "genre": [
-        "소설",
-        "시",
-        "희곡"
-      ],
-      "publisher": [],
-      "book_type": [
-        "전자책",
-        "한정판",
-        "시리즈"
-      ],
-      "author": [],
-      "award": [],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407457951",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:0970c574293f:20261119",
-      "required_field_proxy": {
-        "author_name": false,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "타키 포오 네버 다이 과학 어드벤처 5 : 노벨상을 찾아서!/박시연 지음, 팀키즈 그림, 이승훈 감수, 캐릭온TV 원작/대원키즈",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407455499&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407455499&rssType=1&type=item",
-      "event_at": "2026-11-19T02:35:00+00:00",
-      "isbn": "407455499",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "과학",
-        "여행",
-        "컴퓨터",
-        "만화",
-        "어린이"
-      ],
-      "publisher": [],
-      "book_type": [
-        "시리즈"
-      ],
-      "author": [],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407455499",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:51b9b428e66a:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "뉴 잭 스윙/박서련 지음/창비",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407453304&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407453304&rssType=1&type=item",
-      "event_at": "2026-11-19T02:10:00+00:00",
-      "isbn": "407453304",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "이상문학상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "추리"
-      ],
-      "publisher": [
-        "창비"
-      ],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "이상문학상",
-        "김유정문학상",
-        "수상",
-        "문학상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407453304",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:ca4e9e23da9a:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "전사들 슈퍼 에디션 : 브램블스타의 폭풍 (양장)/에린 헌터 지음, 이주현 옮김/가람어린이",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407452804&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407452804&rssType=1&type=item",
-      "event_at": "2026-11-19T02:03:00+00:00",
-      "isbn": "407452804",
-      "rank": 4,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "만화",
-        "어린이",
-        "동화"
-      ],
-      "publisher": [],
-      "book_type": [
-        "베스트셀러",
-        "시리즈"
-      ],
-      "author": [
-        "번역"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407452804",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:ebf0608c0e0f:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "엉뚱한 노마/앤 카슨 지음, 신해경 옮김/봄날의책",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407450602&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407450602&rssType=1&type=item",
-      "event_at": "2026-11-19T01:35:00+00:00",
-      "isbn": "407450602",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "노벨문학상",
-      "genre": [
-        "에세이",
-        "시",
-        "문학",
-        "역사",
-        "여행"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "노벨문학상",
-        "수상",
-        "문학상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407450602",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:cbe13582e0b9:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Book Riot",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "Meet the Winner of the 2026 National Book Award for Nonfiction",
-      "url": "https://bookriot.com/2026-national-book-award-for-nonfiction-winner",
-      "source_url": "https://bookriot.com/2026-national-book-award-for-nonfiction-winner",
-      "event_at": "2026-11-19T13:55:14+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "award",
-        "winner"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_source:book-riot:7602f7a29e12",
-      "canonical_key_status": "source_proxy",
-      "event_key": "award_signal:f00e46751c0d:20261119",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "Publishers Weekly",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "2026 Shanghai International Children’s Book Fair: A Brief Look at the Chinese Children’s Book Market",
-      "url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101794-2026-shanghai-international-children-s-book-fair-a-brief-look-at-the-chinese-children-s-book-market.html",
-      "source_url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101794-2026-shanghai-international-children-s-book-fair-a-brief-look-at-the-chinese-children-s-book-market.html",
-      "event_at": "2026-11-17T05:00:00+00:00",
-      "isbn": "1017942026",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "book fair",
-      "award_name": "",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [],
-      "book_event": [
-        "book fair"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:1017942026",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:6e78128b8044:20261117",
-      "required_field_proxy": {
-        "author_name": false,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "source": "Publishers Weekly",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "2026 Shanghai International Children’s Book Fair: Exhibitors Look for New Market Opportunities",
-      "url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101793-2026-shanghai-international-children-s-book-fair-exhibitors-look-for-new-market-opportunities.html",
-      "source_url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101793-2026-shanghai-international-children-s-book-fair-exhibitors-look-for-new-market-opportunities.html",
-      "event_at": "2026-11-17T05:00:00+00:00",
-      "isbn": "1017932026",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "book fair",
-      "award_name": "",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [],
-      "book_event": [
-        "book fair"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:1017932026",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:e020a05b2f02:20261117",
-      "required_field_proxy": {
-        "author_name": false,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "source": "Publishers Weekly",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "David Levithan, Gabriel Duckels Win 2026 National Book Award for Young People’s Literature",
-      "url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/101813-david-levithan-gabriel-duckels-win-2026-national-book-award-for-young-people-s-literature.html",
-      "source_url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/101813-david-levithan-gabriel-duckels-win-2026-national-book-award-for-young-people-s-literature.html",
-      "event_at": "2026-11-19T05:00:00+00:00",
-      "isbn": "101813",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [
-        "literature"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:101813",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:2f579ed6ffda:20261119",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Publishers Weekly",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "‘A Reason to Keep Going’: Teens Read 2026 Presents the National Book Award Finalists",
-      "url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-authors/article/101808-a-reason-to-keep-going-teens-read-2026-presents-the-national-book-award-finalists.html",
-      "source_url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-authors/article/101808-a-reason-to-keep-going-teens-read-2026-presents-the-national-book-award-finalists.html",
-      "event_at": "2026-11-18T05:00:00+00:00",
-      "isbn": "101808",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:101808",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:644091915b82:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "이토록 감정적인 존재들/프란스 드 발 지음, 안재하 옮김/오아시스",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407377315&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407377315&rssType=1&type=item",
-      "event_at": "2026-11-18T07:57:00+00:00",
-      "isbn": "407377315",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "문학",
-        "과학",
-        "역사",
-        "정치"
-      ],
-      "publisher": [],
-      "book_type": [
-        "베스트셀러"
-      ],
-      "author": [],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407377315",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:b826860b9dc4:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "나는 나는 자동차/서현 지음/사계절",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407376170&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407376170&rssType=1&type=item",
-      "event_at": "2026-11-18T07:46:00+00:00",
-      "isbn": "407376170",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "그림책",
-        "육아"
-      ],
-      "publisher": [
-        "사계절"
-      ],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407376170",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:ae1c7e335202:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "붉은 소/디파초 지음, 신유나 옮김/옐로스톤",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407374014&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407374014&rssType=1&type=item",
-      "event_at": "2026-11-18T07:28:00+00:00",
-      "isbn": "407374014",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "선정",
-      "genre": [
-        "시",
-        "그림책"
-      ],
-      "publisher": [],
-      "book_type": [
-        "추천도서"
-      ],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "선정",
-        "후보"
-      ],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407374014",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:de6937cb3a28:20261118",
-      "required_field_proxy": {
-        "author_name": true,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "붉은 소/디파초 지음, 신유나 옮김/옐로스톤",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407374014&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407374014&rssType=1&type=item",
-      "event_at": "2026-11-18T07:28:00+00:00",
-      "isbn": "407374014",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "선정",
-      "genre": [
-        "시",
-        "그림책"
-      ],
-      "publisher": [],
-      "book_type": [
-        "추천도서"
-      ],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "선정",
-        "후보"
-      ],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407374014",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:de6937cb3a28:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "투명/박형준 지음/문학동네",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407372721&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407372721&rssType=1&type=item",
-      "event_at": "2026-11-18T07:17:00+00:00",
-      "isbn": "407372721",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "개발"
-      ],
-      "publisher": [
-        "문학동네"
-      ],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407372721",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:8beb7d079f59:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "땅속의 권력, 자원 이야기/서정민 지음/시대의창",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407366753&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407366753&rssType=1&type=item",
-      "event_at": "2026-11-18T06:23:00+00:00",
-      "isbn": "407366753",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "후보",
-      "genre": [
-        "시",
-        "문학",
-        "경제경영",
-        "인문학",
-        "과학",
-        "역사",
-        "사회과학",
-        "정치",
-        "만화"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "저자"
-      ],
-      "award": [
-        "후보"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407366753",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:f1ae60108ac1:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "첫사랑의 속도와 방향을 구하시오/오은결 지음, 오삼이 그림/책읽는곰",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407364646&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407364646&rssType=1&type=item",
-      "event_at": "2026-11-18T06:01:00+00:00",
-      "isbn": "407364646",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "영어",
-        "어린이",
-        "동화"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407364646",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:bc937d611d04:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "달하 노피곰 도다샤/안효경 지음, 포푸라기 그림/이지북",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407358584&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407358584&rssType=1&type=item",
-      "event_at": "2026-11-18T05:00:00+00:00",
-      "isbn": "407358584",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "문학",
-        "역사",
-        "판타지",
-        "어린이",
-        "그림책",
-        "동화"
-      ],
-      "publisher": [
-        "창비"
-      ],
-      "book_type": [
-        "시리즈"
-      ],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407358584",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:bad0198282e2:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "어떡해 어떡해/후시미 미사오 지음, 야마무라 고지 그림, 고향옥 옮김/지성주니어",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407357899&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407357899&rssType=1&type=item",
-      "event_at": "2026-11-18T04:52:00+00:00",
-      "isbn": "407357899",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "선정",
-      "genre": [
-        "시",
-        "일본어",
-        "그림책"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "작가",
-        "번역"
-      ],
-      "award": [
-        "선정"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407357899",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:a149a3ade2e3:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "글로벌리스트/퀸 슬로보디언 지음, 김승우 옮김/arte(아르테)",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407341692&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407341692&rssType=1&type=item",
-      "event_at": "2026-11-18T02:52:00+00:00",
-      "isbn": "407341692",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "경제경영",
-        "과학",
-        "역사",
-        "사회과학",
-        "정치",
-        "법률"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "역자"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407341692",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:1644ba7cbb7f:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "나중엔 다들 반대했었다고 말할 것이다/오마르 엘 아카드 지음, 송섬별 옮김/창비",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407336848&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407336848&rssType=1&type=item",
-      "event_at": "2026-11-18T02:16:00+00:00",
-      "isbn": "407336848",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "에세이",
-        "시",
-        "문학",
-        "인문학",
-        "과학",
-        "사회과학"
-      ],
-      "publisher": [
-        "창비"
-      ],
-      "book_type": [
-        "베스트셀러"
-      ],
-      "author": [
-        "데뷔"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407336848",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:d0a2b6ab0e50:20261118",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
       },
       "required_field_gaps": []
     }
