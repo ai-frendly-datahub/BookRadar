@@ -1,6 +1,6 @@
 {
   "category": "book",
-  "generated_at": "2026-12-07T09:32:39.967374+00:00",
+  "generated_at": "2026-12-08T11:42:39.725649+00:00",
   "scope_note": "BookRadar separates retailer ranking, library lending, author event, and award evidence from broad publishing news, review, and community feeds. Community discussion remains contextual until ISBN or event identifiers exist.",
   "summary": {
     "total_sources": 32,
@@ -16,20 +16,20 @@
     "collection_error_count": 0,
     "sales_ranking_events": 31,
     "library_lending_events": 0,
-    "author_event_events": 18,
-    "award_signal_events": 89,
-    "book_signal_event_count": 138,
-    "official_or_operational_event_count": 104,
+    "author_event_events": 16,
+    "award_signal_events": 80,
+    "book_signal_event_count": 127,
+    "official_or_operational_event_count": 96,
     "community_proxy_event_count": 0,
-    "complete_canonical_key_count": 111,
-    "proxy_canonical_key_count": 27,
+    "complete_canonical_key_count": 103,
+    "proxy_canonical_key_count": 24,
     "missing_canonical_key_count": 0,
-    "isbn_present_count": 111,
-    "author_present_count": 70,
-    "publisher_present_count": 40,
+    "isbn_present_count": 103,
+    "author_present_count": 61,
+    "publisher_present_count": 39,
     "rank_present_count": 42,
     "lending_count_present_count": 0,
-    "event_required_field_gap_count": 36,
+    "event_required_field_gap_count": 34,
     "tracked_source_gap_count": 0,
     "missing_event_model_count": 1,
     "source_backlog_candidate_count": 4,
@@ -49,7 +49,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 272,
+      "article_count": 243,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -75,7 +75,7 @@
       "article_count": 31,
       "event_count": 31,
       "latest_event_at": "2026-12-06T22:02:00+00:00",
-      "age_days": 0.48,
+      "age_days": 1.57,
       "latest_title": "[알라딘 베스트 RSS] 도서종합 분야 주간 베스트셀러",
       "latest_url": "http://www.aladin.co.kr/rsscenter/go.aspx?branch=book&cid=0&days=2026122&rssType=5&type=BEST",
       "latest_source_signal": [
@@ -240,7 +240,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 133,
+      "article_count": 126,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -263,7 +263,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 71,
+      "article_count": 72,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -332,7 +332,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 72,
+      "article_count": 73,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -378,7 +378,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 62,
+      "article_count": 70,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -1300,7 +1300,9 @@
       "publisher": [
         "민음사"
       ],
-      "book_type": [],
+      "book_type": [
+        "화제의 책"
+      ],
       "author": [
         "작가"
       ],
@@ -5440,653 +5442,6 @@
       "required_field_gaps": []
     },
     {
-      "source": "Book Riot",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "The 2027 Children’s Booker Award Shortlist: Meet The New Literary Award",
-      "url": "https://bookriot.com/the-2027-childrens-booker-award-shortlist",
-      "source_url": "https://bookriot.com/the-2027-childrens-booker-award-shortlist",
-      "event_at": "2026-11-24T11:19:39+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "booker",
-      "genre": [
-        "literary"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "booker",
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_source:book-riot:1e99e860762c",
-      "canonical_key_status": "source_proxy",
-      "event_key": "award_signal:87c566a83bf4:20261124",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "Book Riot",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "A Nobel Laureate’s Best-Known Work",
-      "url": "https://bookriot.com/zero-to-well-read-the-autobiography-of-red",
-      "source_url": "https://bookriot.com/zero-to-well-read-the-autobiography-of-red",
-      "event_at": "2026-11-24T10:00:00+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "nobel",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "nobel",
-        "winner"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_source:book-riot:7cfaf93f0b24",
-      "canonical_key_status": "source_proxy",
-      "event_key": "award_signal:f969df2c297a:20261124",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "용선생 교과서 사회 1/사회평론 역사연구소 외 지음, 뭉선생 그림, 전종한 외 감수, 이우일 캐릭터/사회평론주니어",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407967653&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407967653&rssType=1&type=item",
-      "event_at": "2026-11-24T08:42:00+00:00",
-      "isbn": "407967653",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "",
-      "genre": [
-        "시",
-        "과학",
-        "역사",
-        "철학",
-        "교육",
-        "정치",
-        "만화",
-        "어린이"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407967653",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:62dec3867a0d:20261124",
-      "required_field_proxy": {
-        "author_name": false,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "용선생 교과서 사회 2/사회평론 역사연구소 외 지음, 뭉선생 그림, 전종한 외 감수, 이우일 캐릭터/사회평론주니어",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407965218&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407965218&rssType=1&type=item",
-      "event_at": "2026-11-24T08:26:00+00:00",
-      "isbn": "407965218",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "",
-      "genre": [
-        "시",
-        "과학",
-        "역사",
-        "철학",
-        "여행",
-        "교육",
-        "정치",
-        "만화",
-        "어린이"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407965218",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:bb42cb6124b5:20261124",
-      "required_field_proxy": {
-        "author_name": false,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "source": "The Guardian Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "First Children’s Booker prize reveals ‘Great Eight’ shortlist",
-      "url": "https://www.theguardian.com/books/2026/nov/24/first-childrens-booker-prize-reveals-great-eight-shortlist",
-      "source_url": "https://www.theguardian.com/books/2026/nov/24/first-childrens-booker-prize-reveals-great-eight-shortlist",
-      "event_at": "2026-11-24T07:30:09+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "booker",
-      "genre": [
-        "fiction",
-        "literary"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "author"
-      ],
-      "award": [
-        "booker",
-        "award",
-        "winner"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_edition:title:2e005ea423c1",
-      "canonical_key_status": "title_proxy",
-      "event_key": "award_signal:a5a0bfaf3e42:20261124",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "쇼펜하우어와 니체 : 연속 강연/게오르크 짐멜 지음, 홍사현 옮김/문학과지성사",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407950876&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407950876&rssType=1&type=item",
-      "event_at": "2026-11-24T06:50:00+00:00",
-      "isbn": "407950876",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "강연",
-      "award_name": "",
-      "genre": [
-        "시",
-        "문학",
-        "인문학",
-        "과학",
-        "역사",
-        "예술",
-        "철학"
-      ],
-      "publisher": [
-        "문학과지성사"
-      ],
-      "book_type": [],
-      "author": [],
-      "award": [],
-      "book_event": [
-        "강연"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407950876",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:bb9f449a8f8d:20261124",
-      "required_field_proxy": {
-        "author_name": false,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "퇴마 서점 1/도미야스 요코 지음, 오카베 리카 그림, 고향옥 옮김/가람어린이",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407940007&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407940007&rssType=1&type=item",
-      "event_at": "2026-11-24T05:14:00+00:00",
-      "isbn": "407940007",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "판타지",
-        "추리",
-        "어린이",
-        "동화"
-      ],
-      "publisher": [],
-      "book_type": [
-        "시리즈"
-      ],
-      "author": [],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407940007",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:b6d0b5fd1d17:20261124",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "아무도 그 아이가 어디로 가는지 무슨 일을 하려는지 묻지 않았다/서현범 지음/민음사",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407939700&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407939700&rssType=1&type=item",
-      "event_at": "2026-11-24T05:11:00+00:00",
-      "isbn": "407939700",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "오늘의 작가상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "스릴러"
-      ],
-      "publisher": [
-        "민음사"
-      ],
-      "book_type": [],
-      "author": [
-        "작가",
-        "저자"
-      ],
-      "award": [
-        "오늘의 작가상",
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407939700",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:06121819f4cb:20261124",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Publishers Weekly",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "Inaugural Children’s Booker Prize Announces Shortlist, Child Judges",
-      "url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101847-shortlist-child-judges-announced-for-inaugural-children-s-booker-prize.html",
-      "source_url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101847-shortlist-child-judges-announced-for-inaugural-children-s-booker-prize.html",
-      "event_at": "2026-11-24T05:00:00+00:00",
-      "isbn": "101847",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "booker",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "booker"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:101847",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:df8417920ee1:20261124",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "사이버펑크/아스마 말라 지음, 허연정 옮김, 배세진 감수/원더박스",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407925856&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407925856&rssType=1&type=item",
-      "event_at": "2026-11-24T03:29:00+00:00",
-      "isbn": "407925856",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "문학",
-        "인문학",
-        "과학",
-        "역사",
-        "사회과학",
-        "철학",
-        "정치",
-        "sf"
-      ],
-      "publisher": [],
-      "book_type": [
-        "베스트셀러"
-      ],
-      "author": [
-        "저자"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407925856",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:0dab3b742afc:20261124",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "New York Times Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "Jonathan Yardley, Who Reviewed 3,000 Books and Pulled Zero Punches, Has Died",
-      "url": "https://www.nytimes.com/2026/11/20/books/jonathan-yardley-dead.html",
-      "source_url": "https://www.nytimes.com/2026/11/20/books/jonathan-yardley-dead.html",
-      "event_at": "2026-11-23T19:39:08+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "pulitzer",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "pulitzer"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_source:new-york-times-books:09f17b151322",
-      "canonical_key_status": "source_proxy",
-      "event_key": "award_signal:58c293ce1fb1:20261123",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "The Guardian Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "More sex, different endings: how fan fiction makes our dreams come true",
-      "url": "https://www.theguardian.com/books/2026/nov/23/more-sex-different-endings-how-fan-fiction-makes-our-dreams-come-true",
-      "source_url": "https://www.theguardian.com/books/2026/nov/23/more-sex-different-endings-how-fan-fiction-makes-our-dreams-come-true",
-      "event_at": "2026-11-23T12:30:30+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "book fair",
-      "award_name": "",
-      "genre": [
-        "fiction",
-        "novel"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "author"
-      ],
-      "award": [],
-      "book_event": [
-        "book fair"
-      ],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_edition:title:8344830a5c02",
-      "canonical_key_status": "title_proxy",
-      "event_key": "author_event:575b741ca490:20261123",
-      "required_field_proxy": {
-        "author_name": true,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Book Riot",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "The Best Books of 2026, BIPOC Edition",
-      "url": "https://bookriot.com/best-books-of-2026-bipoc-edition",
-      "source_url": "https://bookriot.com/best-books-of-2026-bipoc-edition",
-      "event_at": "2026-11-23T11:19:00+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_source:book-riot:46e2ad2ea956",
-      "canonical_key_status": "source_proxy",
-      "event_key": "award_signal:0be5d184ffd3:20261123",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
       "source": "The Guardian Books",
       "source_type": "rss",
       "trust_tier": "T2_institutional",
@@ -6178,6 +5533,48 @@
       "canonical_key": "book_edition:6037553",
       "canonical_key_status": "complete",
       "event_key": "award_signal:4097546f3bd2:20261119",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Publishers Weekly",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Inaugural Children’s Booker Prize Announces Shortlist, Child Judges",
+      "url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101847-shortlist-child-judges-announced-for-inaugural-children-s-booker-prize.html",
+      "source_url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101847-shortlist-child-judges-announced-for-inaugural-children-s-booker-prize.html",
+      "event_at": "2026-11-24T05:00:00+00:00",
+      "isbn": "101847",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "booker",
+      "genre": [],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [
+        "booker"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:101847",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:df8417920ee1:20261124",
       "required_field_proxy": {
         "isbn": true,
         "award_name": true,
@@ -7096,6 +6493,50 @@
       "required_field_gaps": []
     },
     {
+      "source": "New York Times Books",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Jonathan Yardley, Who Reviewed 3,000 Books and Pulled Zero Punches, Has Died",
+      "url": "https://www.nytimes.com/2026/11/20/books/jonathan-yardley-dead.html",
+      "source_url": "https://www.nytimes.com/2026/11/20/books/jonathan-yardley-dead.html",
+      "event_at": "2026-11-23T19:39:08+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "pulitzer",
+      "genre": [],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [
+        "pulitzer"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_source:new-york-times-books:09f17b151322",
+      "canonical_key_status": "source_proxy",
+      "event_key": "award_signal:58c293ce1fb1:20261123",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
       "source": "Publishers Weekly",
       "source_type": "rss",
       "trust_tier": "T3_professional",
@@ -7140,6 +6581,384 @@
         "source_url": true
       },
       "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "author_event",
+      "title": "용선생 교과서 사회 1/사회평론 역사연구소 외 지음, 뭉선생 그림, 전종한 외 감수, 이우일 캐릭터/사회평론주니어",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407967653&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407967653&rssType=1&type=item",
+      "event_at": "2026-11-24T08:42:00+00:00",
+      "isbn": "407967653",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "도서전",
+      "award_name": "",
+      "genre": [
+        "시",
+        "과학",
+        "역사",
+        "철학",
+        "교육",
+        "정치",
+        "만화",
+        "어린이"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [],
+      "book_event": [
+        "도서전"
+      ],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:407967653",
+      "canonical_key_status": "complete",
+      "event_key": "author_event:62dec3867a0d:20261124",
+      "required_field_proxy": {
+        "author_name": false,
+        "venue": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "author_name"
+      ]
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "author_event",
+      "title": "용선생 교과서 사회 2/사회평론 역사연구소 외 지음, 뭉선생 그림, 전종한 외 감수, 이우일 캐릭터/사회평론주니어",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407965218&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407965218&rssType=1&type=item",
+      "event_at": "2026-11-24T08:26:00+00:00",
+      "isbn": "407965218",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "도서전",
+      "award_name": "",
+      "genre": [
+        "시",
+        "과학",
+        "역사",
+        "철학",
+        "여행",
+        "교육",
+        "정치",
+        "만화",
+        "어린이"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [],
+      "book_event": [
+        "도서전"
+      ],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:407965218",
+      "canonical_key_status": "complete",
+      "event_key": "author_event:bb42cb6124b5:20261124",
+      "required_field_proxy": {
+        "author_name": false,
+        "venue": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "author_name"
+      ]
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "author_event",
+      "title": "쇼펜하우어와 니체 : 연속 강연/게오르크 짐멜 지음, 홍사현 옮김/문학과지성사",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407950876&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407950876&rssType=1&type=item",
+      "event_at": "2026-11-24T06:50:00+00:00",
+      "isbn": "407950876",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "강연",
+      "award_name": "",
+      "genre": [
+        "시",
+        "문학",
+        "인문학",
+        "과학",
+        "역사",
+        "예술",
+        "철학"
+      ],
+      "publisher": [
+        "문학과지성사"
+      ],
+      "book_type": [],
+      "author": [],
+      "award": [],
+      "book_event": [
+        "강연"
+      ],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:407950876",
+      "canonical_key_status": "complete",
+      "event_key": "author_event:bb9f449a8f8d:20261124",
+      "required_field_proxy": {
+        "author_name": false,
+        "venue": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "author_name"
+      ]
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "퇴마 서점 1/도미야스 요코 지음, 오카베 리카 그림, 고향옥 옮김/가람어린이",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407940007&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407940007&rssType=1&type=item",
+      "event_at": "2026-11-24T05:14:00+00:00",
+      "isbn": "407940007",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "시",
+        "판타지",
+        "추리",
+        "어린이",
+        "동화"
+      ],
+      "publisher": [],
+      "book_type": [
+        "시리즈"
+      ],
+      "author": [],
+      "award": [
+        "수상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:407940007",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:b6d0b5fd1d17:20261124",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "아무도 그 아이가 어디로 가는지 무슨 일을 하려는지 묻지 않았다/서현범 지음/민음사",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407939700&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407939700&rssType=1&type=item",
+      "event_at": "2026-11-24T05:11:00+00:00",
+      "isbn": "407939700",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "오늘의 작가상",
+      "genre": [
+        "소설",
+        "시",
+        "희곡",
+        "문학",
+        "스릴러"
+      ],
+      "publisher": [
+        "민음사"
+      ],
+      "book_type": [],
+      "author": [
+        "작가",
+        "저자"
+      ],
+      "award": [
+        "오늘의 작가상",
+        "수상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:407939700",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:06121819f4cb:20261124",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "사이버펑크/아스마 말라 지음, 허연정 옮김, 배세진 감수/원더박스",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407925856&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407925856&rssType=1&type=item",
+      "event_at": "2026-11-24T03:29:00+00:00",
+      "isbn": "407925856",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "시",
+        "문학",
+        "인문학",
+        "과학",
+        "역사",
+        "사회과학",
+        "철학",
+        "정치",
+        "sf"
+      ],
+      "publisher": [],
+      "book_type": [
+        "베스트셀러"
+      ],
+      "author": [
+        "저자"
+      ],
+      "award": [
+        "수상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:407925856",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:0dab3b742afc:20261124",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "The Guardian Books",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "First Children’s Booker prize reveals ‘Great Eight’ shortlist",
+      "url": "https://www.theguardian.com/books/2026/nov/24/first-childrens-booker-prize-reveals-great-eight-shortlist",
+      "source_url": "https://www.theguardian.com/books/2026/nov/24/first-childrens-booker-prize-reveals-great-eight-shortlist",
+      "event_at": "2026-11-24T07:30:09+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "booker",
+      "genre": [
+        "fiction",
+        "literary"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "author"
+      ],
+      "award": [
+        "booker",
+        "award",
+        "winner"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_edition:title:2e005ea423c1",
+      "canonical_key_status": "title_proxy",
+      "event_key": "award_signal:a5a0bfaf3e42:20261124",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
     },
     {
       "source": "The Guardian Books",
@@ -7243,447 +7062,51 @@
       ]
     },
     {
-      "source": "알라딘 신간",
+      "source": "Book Riot",
       "source_type": "rss",
-      "trust_tier": "T1_official",
+      "trust_tier": "T3_professional",
       "content_type": "news",
       "collection_tier": "C1_rss",
       "producer_role": "",
       "info_purpose": [],
       "event_model": "award_signal",
-      "title": "그림자 사건/토머스 핀천 지음, 송은주 옮김/은행나무",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407592190&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407592190&rssType=1&type=item",
-      "event_at": "2026-11-20T06:10:00+00:00",
-      "isbn": "407592190",
+      "title": "The 2027 Children’s Booker Award Shortlist: Meet The New Literary Award",
+      "url": "https://bookriot.com/the-2027-childrens-booker-award-shortlist",
+      "source_url": "https://bookriot.com/the-2027-childrens-booker-award-shortlist",
+      "event_at": "2026-11-24T11:19:39+00:00",
+      "isbn": "",
       "rank": null,
       "retailer": "",
       "library_network": "",
       "lending_count": null,
       "venue": "",
-      "award_name": "노벨문학상",
+      "award_name": "booker",
       "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "역사",
-        "정치",
-        "추리"
-      ],
-      "publisher": [],
-      "book_type": [
-        "완결"
-      ],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "노벨문학상",
-        "문학상",
-        "후보"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407592190",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:bbc87cc7b709:20261120",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "내 말 들려요?/로마나 로마니신.안드레이 레시브 지음, 손성화 옮김/봄나무",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407584943&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407584943&rssType=1&type=item",
-      "event_at": "2026-11-20T05:04:00+00:00",
-      "isbn": "407584943",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "과학",
-        "역사",
-        "철학",
-        "컴퓨터",
-        "어린이",
-        "청소년",
-        "그림책"
+        "literary"
       ],
       "publisher": [],
       "book_type": [],
-      "author": [
-        "작가"
-      ],
+      "author": [],
       "award": [
-        "수상",
-        "선정"
-      ],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407584943",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:6ec050f5d4a8:20261120",
-      "required_field_proxy": {
-        "author_name": true,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "내 말 들려요?/로마나 로마니신.안드레이 레시브 지음, 손성화 옮김/봄나무",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407584943&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407584943&rssType=1&type=item",
-      "event_at": "2026-11-20T05:04:00+00:00",
-      "isbn": "407584943",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "과학",
-        "역사",
-        "철학",
-        "컴퓨터",
-        "어린이",
-        "청소년",
-        "그림책"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "수상",
-        "선정"
-      ],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407584943",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:6ec050f5d4a8:20261120",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "안나를 만나는 일/장윈 지음, 박지민 옮김/글항아리",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407572864&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407572864&rssType=1&type=item",
-      "event_at": "2026-11-20T03:07:00+00:00",
-      "isbn": "407572864",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "역사",
-        "심리"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "작가",
-        "저자"
-      ],
-      "award": [
-        "수상"
+        "booker",
+        "award"
       ],
       "book_event": [],
       "source_signal": [
         "editorial_coverage",
-        "official_book_source",
         "publishing_news_source"
       ],
-      "canonical_key": "book_edition:407572864",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:4956b5ad3e25:20261120",
+      "canonical_key": "book_source:book-riot:1e99e860762c",
+      "canonical_key_status": "source_proxy",
+      "event_key": "award_signal:87c566a83bf4:20261124",
       "required_field_proxy": {
-        "isbn": true,
+        "isbn": false,
         "award_name": true,
         "source_url": true
       },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "히트 업/나카야마 시치리 지음, 문지원 옮김/블루홀식스(블루홀6)",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407571076&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407571076&rssType=1&type=item",
-      "event_at": "2026-11-20T02:46:00+00:00",
-      "isbn": "407571076",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "개발",
-        "추리",
-        "스릴러"
-      ],
-      "publisher": [],
-      "book_type": [
-        "화제의 책",
-        "시리즈"
-      ],
-      "author": [
-        "작가",
-        "데뷔"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407571076",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:6d2849f11070:20261120",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "바임 호텔/욘 포세 지음, 손화수 옮김/문학동네",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407560478&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407560478&rssType=1&type=item",
-      "event_at": "2026-11-20T01:26:00+00:00",
-      "isbn": "407560478",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "노벨문학상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학"
-      ],
-      "publisher": [
-        "문학동네"
-      ],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "노벨문학상",
-        "수상",
-        "문학상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407560478",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:a85ffd174a0d:20261120",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "땅속 변호사 감탄/즐하 지음, 윤동 그림/한빛에듀",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407560156&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407560156&rssType=1&type=item",
-      "event_at": "2026-11-20T01:22:00+00:00",
-      "isbn": "407560156",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "추리",
-        "어린이",
-        "동화"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407560156",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:a5972c048896:20261120",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "내가 숨 쉬는 모든 곳/천선란 지음/허블",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407559507&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=407559507&rssType=1&type=item",
-      "event_at": "2026-11-20T01:14:00+00:00",
-      "isbn": "407559507",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "과학",
-        "sf"
-      ],
-      "publisher": [],
-      "book_type": [
-        "개정판",
-        "초판"
-      ],
-      "author": [
-        "김초엽",
-        "작가",
-        "번역",
-        "데뷔"
-      ],
-      "award": [
-        "수상",
-        "문학상",
-        "후보"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:407559507",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:fdd40974172c:20261120",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
+      "required_field_gaps": [
+        "isbn"
+      ]
     }
   ],
   "daily_review_items": [
@@ -8046,9 +7469,9 @@
     {
       "reason": "missing_required_fields",
       "event_model": "award_signal",
-      "source": "Book Riot",
-      "title": "The 2027 Children’s Booker Award Shortlist: Meet The New Literary Award",
-      "canonical_key": "book_source:book-riot:1e99e860762c",
+      "source": "The Guardian Books",
+      "title": "‘We are dream-walking into a desperate situation’: the Booker prize winner on his sci-fi alien invasion wakeup call",
+      "canonical_key": "book_edition:title:785d192e6e4b",
       "required_field_gaps": [
         "isbn"
       ]
@@ -8056,16 +7479,36 @@
     {
       "reason": "proxy_canonical_key",
       "event_model": "award_signal",
-      "source": "Book Riot",
-      "title": "The 2027 Children’s Booker Award Shortlist: Meet The New Literary Award",
-      "canonical_key_status": "source_proxy"
+      "source": "The Guardian Books",
+      "title": "‘We are dream-walking into a desperate situation’: the Booker prize winner on his sci-fi alien invasion wakeup call",
+      "canonical_key_status": "title_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "author_event",
+      "source": "알라딘 베스트셀러",
+      "title": "4위 가호",
+      "canonical_key": "book_edition:9791141691370",
+      "required_field_gaps": [
+        "author_name"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "author_event",
+      "source": "알라딘 베스트셀러",
+      "title": "15위 트렌드 코리아 2027",
+      "canonical_key": "book_edition:9791124073483",
+      "required_field_gaps": [
+        "author_name"
+      ]
     },
     {
       "reason": "missing_required_fields",
       "event_model": "award_signal",
-      "source": "Book Riot",
-      "title": "A Nobel Laureate’s Best-Known Work",
-      "canonical_key": "book_source:book-riot:7cfaf93f0b24",
+      "source": "New York Times Books",
+      "title": "Jonathan Yardley, Who Reviewed 3,000 Books and Pulled Zero Punches, Has Died",
+      "canonical_key": "book_source:new-york-times-books:09f17b151322",
       "required_field_gaps": [
         "isbn"
       ]
@@ -8073,8 +7516,8 @@
     {
       "reason": "proxy_canonical_key",
       "event_model": "award_signal",
-      "source": "Book Riot",
-      "title": "A Nobel Laureate’s Best-Known Work",
+      "source": "New York Times Books",
+      "title": "Jonathan Yardley, Who Reviewed 3,000 Books and Pulled Zero Punches, Has Died",
       "canonical_key_status": "source_proxy"
     },
     {
@@ -8096,23 +7539,6 @@
       "required_field_gaps": [
         "author_name"
       ]
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "award_signal",
-      "source": "The Guardian Books",
-      "title": "First Children’s Booker prize reveals ‘Great Eight’ shortlist",
-      "canonical_key": "book_edition:title:2e005ea423c1",
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "award_signal",
-      "source": "The Guardian Books",
-      "title": "First Children’s Booker prize reveals ‘Great Eight’ shortlist",
-      "canonical_key_status": "title_proxy"
     },
     {
       "reason": "missing_required_fields",
