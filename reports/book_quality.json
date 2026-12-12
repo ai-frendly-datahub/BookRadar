@@ -1,6 +1,6 @@
 {
   "category": "book",
-  "generated_at": "2026-12-11T16:08:59.926204+00:00",
+  "generated_at": "2026-12-12T15:25:49.261191+00:00",
   "scope_note": "BookRadar separates retailer ranking, library lending, author event, and award evidence from broad publishing news, review, and community feeds. Community discussion remains contextual until ISBN or event identifiers exist.",
   "summary": {
     "total_sources": 32,
@@ -16,20 +16,20 @@
     "collection_error_count": 0,
     "sales_ranking_events": 31,
     "library_lending_events": 0,
-    "author_event_events": 14,
-    "award_signal_events": 127,
-    "book_signal_event_count": 172,
+    "author_event_events": 13,
+    "award_signal_events": 130,
+    "book_signal_event_count": 174,
     "official_or_operational_event_count": 143,
     "community_proxy_event_count": 0,
     "complete_canonical_key_count": 150,
-    "proxy_canonical_key_count": 22,
+    "proxy_canonical_key_count": 24,
     "missing_canonical_key_count": 0,
     "isbn_present_count": 150,
-    "author_present_count": 92,
-    "publisher_present_count": 41,
-    "rank_present_count": 43,
+    "author_present_count": 96,
+    "publisher_present_count": 42,
+    "rank_present_count": 42,
     "lending_count_present_count": 0,
-    "event_required_field_gap_count": 30,
+    "event_required_field_gap_count": 31,
     "tracked_source_gap_count": 0,
     "missing_event_model_count": 1,
     "source_backlog_candidate_count": 4,
@@ -75,7 +75,7 @@
       "article_count": 31,
       "event_count": 31,
       "latest_event_at": "2026-12-06T22:02:00+00:00",
-      "age_days": 4.75,
+      "age_days": 5.72,
       "latest_title": "[알라딘 베스트 RSS] 도서종합 분야 주간 베스트셀러",
       "latest_url": "http://www.aladin.co.kr/rsscenter/go.aspx?branch=book&cid=0&days=2026122&rssType=5&type=BEST",
       "latest_source_signal": [
@@ -240,7 +240,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 164,
+      "article_count": 173,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -286,7 +286,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 28,
+      "article_count": 30,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -309,7 +309,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 99,
+      "article_count": 103,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -332,7 +332,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 86,
+      "article_count": 88,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -378,7 +378,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 72,
+      "article_count": 70,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -782,6 +782,149 @@
   ],
   "events": [
     {
+      "source": "The Guardian Books",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
+      "url": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
+      "source_url": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
+      "event_at": "2026-12-12T09:00:30+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "award",
+      "genre": [
+        "novel",
+        "poetry"
+      ],
+      "publisher": [
+        "publisher"
+      ],
+      "book_type": [],
+      "author": [
+        "writer"
+      ],
+      "award": [
+        "award"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_edition:title:b143bd86e198",
+      "canonical_key_status": "title_proxy",
+      "event_key": "award_signal:1218cc097beb:20261212",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
+      "source": "New York Times Books",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "review",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Lena Dunham Is Announced as 2027 Booker Prize Celebrity Judge",
+      "url": "https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html",
+      "source_url": "https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html",
+      "event_at": "2026-12-11T21:46:45+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "booker",
+      "genre": [
+        "literary"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [
+        "booker"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "book_review_source",
+        "editorial_coverage"
+      ],
+      "canonical_key": "book_source:new-york-times-books:50016126ba2d",
+      "canonical_key_status": "source_proxy",
+      "event_key": "award_signal:6ff810714f11:20261211",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
+      "source": "Book Riot",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Book Riot’s Deals of the Day for December 11, 2026",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-11-2026",
+      "source_url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-11-2026",
+      "event_at": "2026-12-11T17:11:04+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "award",
+      "genre": [
+        "memoir"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [
+        "award"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_source:book-riot:6eb68a0c9052",
+      "canonical_key_status": "source_proxy",
+      "event_key": "award_signal:cdb7d4e02b09:20261211",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
       "source": "New York Times Books",
       "source_type": "rss",
       "trust_tier": "T2_institutional",
@@ -875,6 +1018,333 @@
       ]
     },
     {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "투자자 케인스/존 와식 지음, 이건 외 옮김/에프엔미디어",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409245725&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409245725&rssType=1&type=item",
+      "event_at": "2026-12-10T07:29:00+00:00",
+      "isbn": "409245725",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "시",
+        "경제경영",
+        "자기계발"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "저자",
+        "번역"
+      ],
+      "award": [
+        "수상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:409245725",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:b9d5fb4c23ae:20261210",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "한유와 루리의 아홉 달/카리나 얀 글레이저 지음, 김예원 옮김/보물창고",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409236398&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409236398&rssType=1&type=item",
+      "event_at": "2026-12-10T06:19:00+00:00",
+      "isbn": "409236398",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "시",
+        "어린이",
+        "동화"
+      ],
+      "publisher": [],
+      "book_type": [
+        "베스트셀러"
+      ],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "수상",
+        "선정"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:409236398",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:96feef7aee8f:20261210",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "진공 포장/김영주 지음/책담",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409227976&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409227976&rssType=1&type=item",
+      "event_at": "2026-12-10T05:07:00+00:00",
+      "isbn": "409227976",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "문학상",
+      "genre": [
+        "소설",
+        "시",
+        "문학",
+        "심리",
+        "교육",
+        "판타지",
+        "어린이",
+        "청소년",
+        "동화"
+      ],
+      "publisher": [
+        "위즈덤하우스"
+      ],
+      "book_type": [
+        "개정판"
+      ],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "문학상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:409227976",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:ec97afcd5c74:20261210",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "플라스틱 심장 사용법/이세연.최세하 외 지음/민음사",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409216986&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409216986&rssType=1&type=item",
+      "event_at": "2026-12-10T03:08:00+00:00",
+      "isbn": "409216986",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "소설",
+        "에세이",
+        "시",
+        "문학",
+        "청소년"
+      ],
+      "publisher": [
+        "민음사"
+      ],
+      "book_type": [
+        "개정판"
+      ],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "수상",
+        "문학상",
+        "후보"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:409216986",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:2c87f46a622c:20261210",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "파인애플 고춧가루 레시피/신다다 지음/창비",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409208134&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409208134&rssType=1&type=item",
+      "event_at": "2026-12-10T01:36:00+00:00",
+      "isbn": "409208134",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "소설",
+        "시",
+        "문학",
+        "인문학",
+        "어린이",
+        "청소년"
+      ],
+      "publisher": [
+        "창비"
+      ],
+      "book_type": [
+        "개정판"
+      ],
+      "author": [
+        "작가"
+      ],
+      "award": [
+        "수상",
+        "문학상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:409208134",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:c9fb18ebf4c0:20261210",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "알라딘 신간",
+      "source_type": "rss",
+      "trust_tier": "T1_official",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "운이 좋다면,/베키 체임버스 지음, 최세진 옮김/서해문집",
+      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409207798&rssType=1&type=item",
+      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=409207798&rssType=1&type=item",
+      "event_at": "2026-12-10T01:32:00+00:00",
+      "isbn": "409207798",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "수상",
+      "genre": [
+        "소설",
+        "시",
+        "희곡",
+        "문학",
+        "과학",
+        "sf"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [
+        "김초엽"
+      ],
+      "award": [
+        "수상"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "official_book_source",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_edition:409207798",
+      "canonical_key_status": "complete",
+      "event_key": "award_signal:b236f3badc6f:20261210",
+      "required_field_proxy": {
+        "isbn": true,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
       "source": "Book Riot",
       "source_type": "rss",
       "trust_tier": "T3_professional",
@@ -911,52 +1381,6 @@
       "canonical_key": "book_source:book-riot:4dc0057714e0",
       "canonical_key_status": "source_proxy",
       "event_key": "award_signal:903c0a143580:20261209",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "source": "New York Times Books",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "review",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "Lena Dunham Is Announced as 2027 Booker Prize Celebrity Judge",
-      "url": "https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html",
-      "source_url": "https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html",
-      "event_at": "2026-12-09T13:25:31+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "booker",
-      "genre": [
-        "literary"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "booker"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "book_review_source",
-        "editorial_coverage"
-      ],
-      "canonical_key": "book_source:new-york-times-books:50016126ba2d",
-      "canonical_key_status": "source_proxy",
-      "event_key": "award_signal:6ff810714f11:20261209",
       "required_field_proxy": {
         "isbn": false,
         "award_name": true,
@@ -7414,53 +7838,6 @@
       ]
     },
     {
-      "source": "Book Riot",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "Book Riot’s Deals of the Day for November 28, 2026",
-      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-november-28-2026",
-      "source_url": "https://bookriot.com/book-riots-deals-of-the-day-for-november-28-2026",
-      "event_at": "2026-11-28T11:00:00+00:00",
-      "isbn": "",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "award",
-      "genre": [
-        "romance",
-        "thriller"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "award"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_source:book-riot:490887df43ee",
-      "canonical_key_status": "source_proxy",
-      "event_key": "award_signal:076066d01bcb:20261128",
-      "required_field_proxy": {
-        "isbn": false,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
       "source": "The Guardian Books",
       "source_type": "rss",
       "trust_tier": "T2_institutional",
@@ -8144,6 +8521,53 @@
         "source_url": true
       },
       "required_field_gaps": []
+    },
+    {
+      "source": "Book Riot",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "award_signal",
+      "title": "Book Riot’s Deals of the Day for November 28, 2026",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-november-28-2026",
+      "source_url": "https://bookriot.com/book-riots-deals-of-the-day-for-november-28-2026",
+      "event_at": "2026-11-28T11:00:00+00:00",
+      "isbn": "",
+      "rank": null,
+      "retailer": "",
+      "library_network": "",
+      "lending_count": null,
+      "venue": "",
+      "award_name": "award",
+      "genre": [
+        "romance",
+        "thriller"
+      ],
+      "publisher": [],
+      "book_type": [],
+      "author": [],
+      "award": [
+        "award"
+      ],
+      "book_event": [],
+      "source_signal": [
+        "editorial_coverage",
+        "publishing_news_source"
+      ],
+      "canonical_key": "book_source:book-riot:490887df43ee",
+      "canonical_key_status": "source_proxy",
+      "event_key": "award_signal:076066d01bcb:20261128",
+      "required_field_proxy": {
+        "isbn": false,
+        "award_name": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "isbn"
+      ]
     },
     {
       "source": "Publishers Weekly",
@@ -9096,322 +9520,60 @@
         "retailer": true
       },
       "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "행복의 추락/앤지 김 지음, 이봄이랑 옮김/문학동네",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408173848&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408173848&rssType=1&type=item",
-      "event_at": "2026-11-26T07:29:00+00:00",
-      "isbn": "408173848",
-      "rank": 1,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학"
-      ],
-      "publisher": [
-        "문학동네"
-      ],
-      "book_type": [
-        "베스트셀러"
-      ],
-      "author": [
-        "작가",
-        "데뷔"
-      ],
-      "award": [
-        "수상",
-        "올해의 책",
-        "선정"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:408173848",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:13a0936046f9:20261126",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "공실/양송이 지음/문학과지성사",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408168928&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408168928&rssType=1&type=item",
-      "event_at": "2026-11-26T06:44:00+00:00",
-      "isbn": "408168928",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "문학상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "문학",
-        "인문학"
-      ],
-      "publisher": [
-        "문학과지성사"
-      ],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "문학상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:408168928",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:8a006e22e32d:20261126",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "author_event",
-      "title": "산타 사냥/차야다 지음/웅진주니어",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408166203&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408166203&rssType=1&type=item",
-      "event_at": "2026-11-26T06:22:00+00:00",
-      "isbn": "408166203",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "그림책"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "수상"
-      ],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:408166203",
-      "canonical_key_status": "complete",
-      "event_key": "author_event:3cfc5a672cc1:20261126",
-      "required_field_proxy": {
-        "author_name": false,
-        "venue": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "산타 사냥/차야다 지음/웅진주니어",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408166203&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408166203&rssType=1&type=item",
-      "event_at": "2026-11-26T06:22:00+00:00",
-      "isbn": "408166203",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "도서전",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "그림책"
-      ],
-      "publisher": [],
-      "book_type": [],
-      "author": [],
-      "award": [
-        "수상"
-      ],
-      "book_event": [
-        "도서전"
-      ],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:408166203",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:3cfc5a672cc1:20261126",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "미스테리아 66호/미스테리아 편집부 지음/엘릭시르",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408158562&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408158562&rssType=1&type=item",
-      "event_at": "2026-11-26T05:16:00+00:00",
-      "isbn": "408158562",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "소설",
-        "시",
-        "희곡",
-        "역사",
-        "mystery",
-        "어린이"
-      ],
-      "publisher": [],
-      "book_type": [
-        "시리즈"
-      ],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:408158562",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:3fc7c9b179c2:20261126",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "알라딘 신간",
-      "source_type": "rss",
-      "trust_tier": "T1_official",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "award_signal",
-      "title": "건전지 엄마 (겨울 리커버 특별판)/강인숙.전승배 지음/창비",
-      "url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408143379&rssType=1&type=item",
-      "source_url": "http://www.aladin.co.kr/rsscenter/go.aspx?itemId=408143379&rssType=1&type=item",
-      "event_at": "2026-11-26T02:40:00+00:00",
-      "isbn": "408143379",
-      "rank": null,
-      "retailer": "",
-      "library_network": "",
-      "lending_count": null,
-      "venue": "",
-      "award_name": "수상",
-      "genre": [
-        "시",
-        "어린이",
-        "그림책"
-      ],
-      "publisher": [
-        "창비"
-      ],
-      "book_type": [
-        "시리즈"
-      ],
-      "author": [
-        "작가"
-      ],
-      "award": [
-        "수상"
-      ],
-      "book_event": [],
-      "source_signal": [
-        "editorial_coverage",
-        "official_book_source",
-        "publishing_news_source"
-      ],
-      "canonical_key": "book_edition:408143379",
-      "canonical_key_status": "complete",
-      "event_key": "award_signal:751d5e44f043:20261126",
-      "required_field_proxy": {
-        "isbn": true,
-        "award_name": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
     }
   ],
   "daily_review_items": [
+    {
+      "reason": "missing_required_fields",
+      "event_model": "award_signal",
+      "source": "The Guardian Books",
+      "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
+      "canonical_key": "book_edition:title:b143bd86e198",
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "award_signal",
+      "source": "The Guardian Books",
+      "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
+      "canonical_key_status": "title_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "award_signal",
+      "source": "New York Times Books",
+      "title": "Lena Dunham Is Announced as 2027 Booker Prize Celebrity Judge",
+      "canonical_key": "book_source:new-york-times-books:50016126ba2d",
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "award_signal",
+      "source": "New York Times Books",
+      "title": "Lena Dunham Is Announced as 2027 Booker Prize Celebrity Judge",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "award_signal",
+      "source": "Book Riot",
+      "title": "Book Riot’s Deals of the Day for December 11, 2026",
+      "canonical_key": "book_source:book-riot:6eb68a0c9052",
+      "required_field_gaps": [
+        "isbn"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "award_signal",
+      "source": "Book Riot",
+      "title": "Book Riot’s Deals of the Day for December 11, 2026",
+      "canonical_key_status": "source_proxy"
+    },
     {
       "reason": "missing_required_fields",
       "event_model": "award_signal",
@@ -9461,23 +9623,6 @@
       "event_model": "award_signal",
       "source": "Book Riot",
       "title": "Obama’s Favorite Books of 2026",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "award_signal",
-      "source": "New York Times Books",
-      "title": "Lena Dunham Is Announced as 2027 Booker Prize Celebrity Judge",
-      "canonical_key": "book_source:new-york-times-books:50016126ba2d",
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "award_signal",
-      "source": "New York Times Books",
-      "title": "Lena Dunham Is Announced as 2027 Booker Prize Celebrity Judge",
       "canonical_key_status": "source_proxy"
     },
     {
@@ -9761,23 +9906,6 @@
     {
       "reason": "missing_required_fields",
       "event_model": "award_signal",
-      "source": "Book Riot",
-      "title": "Book Riot’s Deals of the Day for November 28, 2026",
-      "canonical_key": "book_source:book-riot:490887df43ee",
-      "required_field_gaps": [
-        "isbn"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "award_signal",
-      "source": "Book Riot",
-      "title": "Book Riot’s Deals of the Day for November 28, 2026",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "award_signal",
       "source": "The Guardian Books",
       "title": "‘We are dream-walking into a desperate situation’: the Booker prize winner on his sci-fi alien invasion wakeup call",
       "canonical_key": "book_edition:title:785d192e6e4b",
@@ -9825,26 +9953,6 @@
       "source": "New York Times Books",
       "title": "Book Review: ‘Reading the Bones,’ by Marc Aronson and John S. Mead",
       "canonical_key_status": "title_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "author_event",
-      "source": "알라딘 신간",
-      "title": "영원히 사는 법/콜린 톰슨 글.그림, 이지원 옮김/논장",
-      "canonical_key": "book_edition:408264896",
-      "required_field_gaps": [
-        "author_name"
-      ]
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "author_event",
-      "source": "알라딘 베스트셀러",
-      "title": "4위 가호",
-      "canonical_key": "book_edition:9791141691370",
-      "required_field_gaps": [
-        "author_name"
-      ]
     }
   ],
   "source_backlog": {
